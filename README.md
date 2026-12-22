@@ -11,7 +11,7 @@ The goal is not a demo notebook, but a service built the way it would run in pro
 ## Milestones
 
 - [x] **v0.1 — Service skeleton:** FastAPI app with health check
-- [ ] **v0.2 — Production-ready API:** typed endpoints, unit tests, Docker image
+- [x] **v0.2 — Production-ready API:** typed endpoints, unit tests, Docker image
 - [ ] **v0.3 — Retrieval pipeline:** embeddings, pgvector, grounded answers with sources
 - [ ] **v0.4 — Agentic RAG:** LangGraph agent, tools exposed through MCP
 - [ ] **v0.5 — Quality:** offline evaluation with Ragas, tracing with Langfuse
